@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Palmarés - FC Barcelona</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #004D98 0%, #A50044 100%);
+            background-attachment: fixed;
+            color: #fff;
+            min-height: 100vh;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        header {
+            text-align: center;
+            padding: 30px 20px;
+        }
+
+        h1 {
+            font-size: 3em;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+        }
+
+        .back-button {
+            display: inline-block;
+            background: rgba(255, 255, 255, 0.2);
+            border: 2px solid #fff;
+            color: #fff;
+            padding: 12px 25px;
+            text-decoration: none;
+            border-radius: 50px;
+            font-size: 1em;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            margin-bottom: 30px;
+        }
+
+        .back-button:hover {
+            background: #fff;
+            color: #004D98;
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+        }
+
+        .section-title {
+            font-size: 2.5em;
+            margin: 40px 0 30px 0;
+            text-align: center;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+            border-bottom: 3px solid rgba(255, 255, 255, 0.3);
+            padding-bottom: 15px;
+        }
+
+        .trophies-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            margin: 30px 0;
+        }
+
+        .trophy-card {
+            background: rgba(255, 255, 255, 0.18);
+            backdrop-filter: blur(15px);
+            border-radius: 20px;
+            padding: 30px;
+            text-align: center;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border: 2px solid rgba(255, 255, 255, 0.25);
+        }
+
+        .trophy-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 40px rgba(0, 0, 0, 0.3);
+            border-color: rgba(255, 255, 255, 0.5);
+        }
+
+        .trophy-name {
+            font-size: 1.3em;
+            font-weight: bold;
+            margin-bottom: 15px;
+            color: #FFD700;
+        }
+
+        .trophy-count {
+            font-size: 4em;
+            font-weight: bold;
+            margin: 15px 0;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+            color: #fff;
+        }
+
+        .trophy-label {
+            font-size: 0.9em;
+            opacity: 0.9;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .total-section {
+            background: rgba(255, 255, 255, 0.22);
+            backdrop-filter: blur(15px);
+            border-radius: 20px;
+            padding: 40px;
+            margin: 50px 0;
+            text-align: center;
+            box-shadow: 0 12px 50px rgba(0, 0, 0, 0.4);
+            border: 2px solid rgba(255, 215, 0, 0.3);
+        }
+
+        .total-title {
+            font-size: 2em;
+            margin-bottom: 20px;
+        }
+
+        .total-count {
+            font-size: 5em;
+            font-weight: bold;
+            color: #FFD700;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px 20px;
+            margin-top: 50px;
+            border-top: 2px solid rgba(255, 255, 255, 0.3);
+        }
+
+        footer p {
+            font-size: 1.3em;
+            font-weight: bold;
+            font-style: italic;
+        }
+
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2em;
+            }
+
+            .section-title {
+                font-size: 1.8em;
+            }
+
+            .trophy-count {
+                font-size: 3em;
+            }
+
+            .total-count {
+                font-size: 3.5em;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>🏆 PALMARÉS FC BARCELONA</h1>
+            <a href="index.html" class="back-button">← Volver a la Página Principal</a>
+        </header>
+
+        <h2 class="section-title">Títulos Nacionales</h2>
+        <div class="trophies-grid">
+            <div class="trophy-card">
+                <div class="trophy-name">La Liga</div>
+                <div class="trophy-count">28</div>
+                <div class="trophy-label">Títulos</div>
+            </div>
+            <div class="trophy-card">
+                <div class="trophy-name">Copa del Rey</div>
+                <div class="trophy-count">32</div>
+                <div class="trophy-label">Títulos</div>
+            </div>
+            <div class="trophy-card">
+                <div class="trophy-name">Supercopa de España</div>
+                <div class="trophy-count">15</div>
+                <div class="trophy-label">Títulos</div>
+            </div>
+            <div class="trophy-card">
+                <div class="trophy-name">Copa Eva Duarte</div>
+                <div class="trophy-count">3</div>
+                <div class="trophy-label">Títulos</div>
+            </div>
+            <div class="trophy-card">
+                <div class="trophy-name">Copa de la Liga</div>
+                <div class="trophy-count">2</div>
+                <div class="trophy-label">Títulos</div>
+            </div>
+        </div>
+
+        <h2 class="section-title">Títulos Internacionales</h2>
+        <div class="trophies-grid">
+            <div class="trophy-card">
+                <div class="trophy-name">Champions League</div>
+                <div class="trophy-count">5</div>
+                <div class="trophy-label">Copas de Europa</div>
+            </div>
+            <div class="trophy-card">
+                <div class="trophy-name">Mundial de Clubes FIFA</div>
+                <div class="trophy-count">3</div>
+                <div class="trophy-label">Títulos</div>
+            </div>
+            <div class="trophy-card">
+                <div class="trophy-name">Supercopa de Europa</div>
+                <div class="trophy-count">5</div>
+                <div class="trophy-label">Títulos</div>
+            </div>
+            <div class="trophy-card">
+                <div class="trophy-name">Recopa de Europa</div>
+                <div class="trophy-count">4</div>
+                <div class="trophy-label">Títulos</div>
+            </div>
+            <div class="trophy-card">
+                <div class="trophy-name">Copa de Ferias</div>
+                <div class="trophy-count">3</div>
+                <div class="trophy-label">Títulos</div>
+            </div>
+            <div class="trophy-card">
+                <div class="trophy-name">Copa Latina</div>
+                <div class="trophy-count">2</div>
+                <div class="trophy-label">Títulos</div>
+            </div>
+        </div>
+
+        <div class="total-section">
+            <div class="total-title">Total de Títulos Oficiales</div>
+            <div class="total-count">98</div>
+            <p style="margin-top: 15px; font-size: 1.1em; opacity: 0.9;">80 Títulos Nacionales + 18 Títulos Internacionales</p>
+        </div>
+
+        <footer>
+            <p>Més que un club</p>
+        </footer>
+    </div>
+</body>
+
+</html>

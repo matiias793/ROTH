@@ -1,0 +1,43 @@
+═══════════════════════════════════════════════════════════════
+   CÓMO ABRIR LA PÁGINA WEB DEL FC BARCELONA
+═══════════════════════════════════════════════════════════════
+
+📋 INSTRUCCIONES:
+
+1. LOCALIZA EL ARCHIVO PRINCIPAL:
+   - Busca el archivo llamado "index.html" en esta carpeta
+   - Este es el archivo principal de la página web
+
+2. ABRIR LA PÁGINA:
+   
+   OPCIÓN A - Doble clic:
+   - Haz doble clic en "index.html"
+   - Se abrirá automáticamente en tu navegador predeterminado
+   
+   OPCIÓN B - Click derecho:
+   - Click derecho en "index.html"
+   - Selecciona "Abrir con" → Elige tu navegador (Chrome, Firefox, Edge, etc.)
+
+   OPCIÓN C - Arrastrar y soltar:
+   - Abre tu navegador (Chrome, Firefox, Edge, etc.)
+   - Arrastra el archivo "index.html" a la ventana del navegador
+
+3. NAVEGACIÓN:
+   - Desde la página principal podrás acceder a:
+     • Alineación
+     • Trofeos 🏆
+     • Mejores Épocas ⭐
+   
+   - Cada página tiene un botón para volver a la página principal
+
+═══════════════════════════════════════════════════════════════
+
+⚠️ NOTA IMPORTANTE:
+   - Asegúrate de que todos los archivos estén en la misma carpeta
+   - No muevas ni elimines la carpeta "images"
+   - Si la imagen no aparece, verifica que exista "images/barca.png"
+
+═══════════════════════════════════════════════════════════════
+
+¡Disfruta explorando la historia del FC Barcelona! 💙❤️
+

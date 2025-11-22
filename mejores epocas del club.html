@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mejores Épocas - FC Barcelona</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #004D98 0%, #A50044 100%);
+            background-attachment: fixed;
+            color: #fff;
+            min-height: 100vh;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        header {
+            text-align: center;
+            padding: 30px 20px;
+        }
+
+        h1 {
+            font-size: 3em;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+        }
+
+        .back-button {
+            display: inline-block;
+            background: rgba(255, 255, 255, 0.2);
+            border: 2px solid #fff;
+            color: #fff;
+            padding: 12px 25px;
+            text-decoration: none;
+            border-radius: 50px;
+            font-size: 1em;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            margin-bottom: 30px;
+        }
+
+        .back-button:hover {
+            background: #fff;
+            color: #004D98;
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+        }
+
+        .timeline {
+            position: relative;
+            padding: 20px 0;
+        }
+
+        .era-card {
+            background: rgba(255, 255, 255, 0.18);
+            backdrop-filter: blur(15px);
+            border-radius: 20px;
+            padding: 35px;
+            margin: 35px 0;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+            border-left: 6px solid #FFD700;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .era-card:hover {
+            transform: translateX(10px);
+            box-shadow: 0 12px 40px rgba(0, 0, 0, 0.3);
+        }
+
+        .era-number {
+            display: inline-block;
+            background: #FFD700;
+            color: #004D98;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            text-align: center;
+            line-height: 50px;
+            font-size: 1.5em;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+
+        .era-title {
+            font-size: 2em;
+            margin-bottom: 10px;
+            color: #FFD700;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+        }
+
+        .era-period {
+            font-size: 1.2em;
+            margin-bottom: 20px;
+            opacity: 0.9;
+            font-weight: bold;
+        }
+
+        .era-description {
+            font-size: 1.1em;
+            margin-bottom: 20px;
+            text-align: justify;
+        }
+
+        .era-hito {
+            background: rgba(255, 215, 0, 0.25);
+            border-left: 5px solid #FFD700;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        .era-hito strong {
+            color: #FFD700;
+            font-size: 1.1em;
+        }
+
+        .era-figuras {
+            margin-top: 20px;
+            padding-top: 20px;
+            border-top: 2px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .era-figuras strong {
+            color: #FFD700;
+            font-size: 1.1em;
+        }
+
+        .figuras-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 10px;
+        }
+
+        .figura-badge {
+            background: rgba(255, 255, 255, 0.25);
+            padding: 10px 18px;
+            border-radius: 25px;
+            font-size: 0.95em;
+            border: 1px solid rgba(255, 255, 255, 0.4);
+            transition: all 0.3s ease;
+        }
+
+        .figura-badge:hover {
+            background: rgba(255, 255, 255, 0.35);
+            transform: scale(1.05);
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px 20px;
+            margin-top: 50px;
+            border-top: 2px solid rgba(255, 255, 255, 0.3);
+        }
+
+        footer p {
+            font-size: 1.3em;
+            font-weight: bold;
+            font-style: italic;
+        }
+
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2em;
+            }
+
+            .era-title {
+                font-size: 1.5em;
+            }
+
+            .era-card:hover {
+                transform: translateX(0);
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>⭐ MEJORES ÉPOCAS DEL FC BARCELONA</h1>
+            <a href="index.html" class="back-button">← Volver a la Página Principal</a>
+        </header>
+
+        <div class="timeline">
+            <!-- Era 1: Kubala -->
+            <div class="era-card">
+                <div class="era-number">1</div>
+                <h2 class="era-title">La Era de Kubala y las 5 Copas</h2>
+                <div class="era-period">1951 - 1953</div>
+                <div class="era-description">
+                    La primera gran era dorada del club, impulsada por la llegada del húngaro Ladislao Kubala. El equipo
+                    practicaba un fútbol espectacular que dejó pequeño el antiguo estadio de Les Corts, obligando a
+                    construir el Camp Nou.
+                </div>
+                <div class="era-hito">
+                    <strong>Hito Clave:</strong> La temporada 1951-52, conocida como la del "Barça de las Cinco Copas",
+                    donde ganaron Liga, Copa, Copa Latina, Copa Eva Duarte y Trofeo Martini & Rossi.
+                </div>
+            </div>
+
+            <!-- Era 2: Dream Team -->
+            <div class="era-card">
+                <div class="era-number">2</div>
+                <h2 class="era-title">El Dream Team de Johan Cruyff</h2>
+                <div class="era-period">1988 - 1996</div>
+                <div class="era-description">
+                    Johan Cruyff regresó como entrenador y revolucionó la filosofía del club implantando el fútbol total
+                    y el estilo de toque. Fue la primera vez que el Barça dominó hegemónicamente el fútbol español.
+                </div>
+                <div class="era-hito">
+                    <strong>Hito Clave:</strong> La consecución de la <strong>primera Copa de Europa</strong> en Wembley
+                    (1992) con el gol de Koeman y ganar 4 Ligas consecutivas (1991-1994).
+                </div>
+                <div class="era-figuras">
+                    <strong>Figuras:</strong>
+                    <div class="figuras-list">
+                        <span class="figura-badge">Guardiola</span>
+                        <span class="figura-badge">Koeman</span>
+                        <span class="figura-badge">Stoichkov</span>
+                        <span class="figura-badge">Romário</span>
+                        <span class="figura-badge">Laudrup</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Era 3: Ronaldinho -->
+            <div class="era-card">
+                <div class="era-number">3</div>
+                <h2 class="era-title">La Era de Ronaldinho</h2>
+                <div class="era-period">2003 - 2008</div>
+                <div class="era-description">
+                    Tras años de sequía, el fichaje de Ronaldinho devolvió la sonrisa y la magia al club. Su fútbol
+                    alegre fue el cimiento para recuperar el trono mundial.
+                </div>
+                <div class="era-hito">
+                    <strong>Hito Clave:</strong> Ganar la <strong>segunda Champions League</strong> en París (2006) y el
+                    aplauso del Santiago Bernabéu al brasileño.
+                </div>
+                <div class="era-figuras">
+                    <strong>Figuras:</strong>
+                    <div class="figuras-list">
+                        <span class="figura-badge">Ronaldinho</span>
+                        <span class="figura-badge">Eto'o</span>
+                        <span class="figura-badge">Deco</span>
+                        <span class="figura-badge">Puyol</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Era 4: Pep Team / Messi -->
+            <div class="era-card">
+                <div class="era-number">4</div>
+                <h2 class="era-title">El Pep Team / La Era Messi</h2>
+                <div class="era-period">2008 - 2012</div>
+                <div class="era-description">
+                    Considerada por muchos como la mejor época en la historia no solo del club, sino del fútbol mundial.
+                    Pep Guardiola perfeccionó el modelo de juego hasta la excelencia con una generación irrepetible de
+                    La Masia liderada por Leo Messi.
+                </div>
+                <div class="era-hito">
+                    <strong>Hito Clave:</strong> El <strong>Sextete</strong> de 2009 (único club en ganarlo todo en un
+                    año natural) y el triplete de 2009. Ganaron 14 títulos de 19 posibles.
+                </div>
+                <div class="era-figuras">
+                    <strong>Figuras:</strong>
+                    <div class="figuras-list">
+                        <span class="figura-badge">Messi</span>
+                        <span class="figura-badge">Xavi</span>
+                        <span class="figura-badge">Iniesta</span>
+                        <span class="figura-badge">Busquets</span>
+                        <span class="figura-badge">Piqué</span>
+                        <span class="figura-badge">Puyol</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Era 5: MSN -->
+            <div class="era-card">
+                <div class="era-number">5</div>
+                <h2 class="era-title">El Tridente (MSN) de Luis Enrique</h2>
+                <div class="era-period">2014 - 2017</div>
+                <div class="era-description">
+                    Evolución del estilo hacia un fútbol más vertical y letal, sustentado en la mejor delantera de la
+                    historia: Messi, Suárez y Neymar.
+                </div>
+                <div class="era-hito">
+                    <strong>Hito Clave:</strong> El <strong>segundo Triplete</strong> de la historia del club en 2015
+                    (Liga, Copa y Champions).
+                </div>
+                <div class="era-figuras">
+                    <strong>Figuras:</strong>
+                    <div class="figuras-list">
+                        <span class="figura-badge">Messi</span>
+                        <span class="figura-badge">Suárez</span>
+                        <span class="figura-badge">Neymar Jr</span>
+                        <span class="figura-badge">Ter Stegen</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <footer>
+            <p>Més que un club</p>
+        </footer>
+    </div>
+</body>
+
+</html>
