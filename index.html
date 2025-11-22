@@ -5,6 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>FC Barcelona - Més que un club</title>
+    <link rel="icon" type="image/png" href="images/barca4.png">
     <style>
         * {
             margin: 0;
@@ -41,6 +42,18 @@
 
         .logo:hover {
             transform: scale(1.05);
+        }
+
+        .escudo {
+            max-width: 200px;
+            margin: 20px auto;
+            display: block;
+            filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.3));
+            transition: transform 0.3s ease;
+        }
+
+        .escudo:hover {
+            transform: scale(1.1) rotate(5deg);
         }
 
         h1 {
@@ -172,6 +185,7 @@
     <div class="container">
         <header>
             <img src="images/barca.png" alt="FC Barcelona Logo" class="logo" onerror="this.style.display='none';">
+            <img src="images/barca4.png" alt="Escudo FC Barcelona" class="escudo">
             <h1>BIENVENIDOS</h1>
             <p class="subtitle">FC Barcelona - Més que un club</p>
         </header>
