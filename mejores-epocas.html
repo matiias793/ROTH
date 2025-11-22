@@ -76,11 +76,19 @@
             border-top: 1px solid rgba(255, 255, 255, 0.2);
             border-bottom: 1px solid rgba(255, 255, 255, 0.2);
             transition: transform 0.3s ease, box-shadow 0.3s ease;
+            display: grid;
+            grid-template-columns: 1fr 300px;
+            gap: 30px;
+            align-items: center;
         }
 
         .era-card:hover {
             transform: translateX(10px);
             box-shadow: 0 12px 40px rgba(0, 0, 0, 0.3);
+        }
+
+        .era-content {
+            flex: 1;
         }
 
         .era-number {
@@ -131,43 +139,13 @@
             font-size: 1.1em;
         }
 
-        .era-figuras {
-            margin-top: 20px;
-            padding-top: 20px;
-            border-top: 2px solid rgba(255, 255, 255, 0.2);
-        }
-
-        .era-figuras strong {
-            color: #FFD700;
-            font-size: 1.1em;
-        }
-
-        .figuras-list {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 10px;
-            margin-top: 10px;
-        }
-
-        .figura-badge {
-            background: rgba(255, 255, 255, 0.25);
-            padding: 10px 18px;
-            border-radius: 25px;
-            font-size: 0.95em;
-            border: 1px solid rgba(255, 255, 255, 0.4);
-            transition: all 0.3s ease;
-        }
-
-        .figura-badge:hover {
-            background: rgba(255, 255, 255, 0.35);
-            transform: scale(1.05);
-        }
-
-        .honorificas-section h3 {
-            color: #FFD700;
-            font-size: 1.5em;
-            margin-bottom: 15px;
-            text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
+        .era-image {
+            width: 100%;
+            max-width: 300px;
+            height: auto;
+            border-radius: 15px;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+            object-fit: cover;
         }
 
         footer {
@@ -192,8 +170,17 @@
                 font-size: 1.5em;
             }
 
+            .era-card {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+
             .era-card:hover {
                 transform: translateX(0);
+            }
+
+            .era-image {
+                max-width: 100%;
             }
         }
     </style>
@@ -202,89 +189,178 @@
 <body>
     <div class="container">
         <header>
-            <h1>⭐ MEJORES ÉPOCAS DEL FC BARCELONA</h1>
-            <p style="font-size: 0.9em; opacity: 0.8; margin-bottom: 20px; font-style: italic;">Basado en la clasificación oficial "Década a Década" del club</p>
+            <h1>⭐ CRONOLOGÍA COMPLETA DEL FC BARCELONA</h1>
+            <p style="font-size: 0.9em; opacity: 0.8; margin-bottom: 20px; font-style: italic;">Década a Década - Fuente Oficial FC Barcelona</p>
             <a href="index.html" class="back-button">← Volver a la Página Principal</a>
         </header>
 
         <div class="timeline">
-            <!-- Era 1: Una época dorada -->
+            <!-- Era 1: Nacimiento y supervivencia -->
             <div class="era-card">
-                <div class="era-number">1</div>
-                <h2 class="era-title">Una época dorada</h2>
-                <div class="era-period">1919 - 1929</div>
-                <div class="era-description">
-                    El equipo comienza a acumular títulos y el fútbol se convierte en un fenómeno de masas.
+                <div class="era-content">
+                    <div class="era-number">1</div>
+                    <h2 class="era-title">Nacimiento y supervivencia</h2>
+                    <div class="era-period">1899 - 1909</div>
+                    <div class="era-description">
+                        Joan Gamper funda el Club y se convierte en su alma e impulsor durante los primeros 25 años, salvando a la entidad de la desaparición en sus momentos más críticos.
+                    </div>
                 </div>
-                <div class="era-hito">
-                    <strong>Hito:</strong> Los jugadores pasan a ser personajes populares e idolatrados por primera vez (el nacimiento del ídolo futbolístico).
-                </div>
+                <img src="images/16070133.webp" alt="Nacimiento del FC Barcelona" class="era-image" onerror="this.style.display='none';">
             </div>
 
-            <!-- Era 2: Kubala y su tiempo -->
+            <!-- Era 2: Consolidación -->
             <div class="era-card">
-                <div class="era-number">2</div>
-                <h2 class="era-title">Kubala y su tiempo</h2>
-                <div class="era-period">1950 - 1961</div>
-                <div class="era-description">
-                    Una década de crecimiento explosivo. El club dobla su masa social gracias al éxito deportivo y la figura de Ladislao Kubala.
+                <div class="era-content">
+                    <div class="era-number">2</div>
+                    <h2 class="era-title">Consolidación en el campo de la calle Industria</h2>
+                    <div class="era-period">1909 - 1919</div>
+                    <div class="era-description">
+                        El club da un salto de calidad con su primer terreno de juego propio. Se ganan los primeros títulos relevantes y crece la masa social.
+                    </div>
                 </div>
-                <div class="era-hito">
-                    <strong>Hito:</strong> La construcción e inauguración del <strong>Camp Nou</strong> (24 de septiembre de 1957) bajo la presidencia de Francesc Miró-Sans, ya que el antiguo campo de Les Corts se quedó pequeño.
-                </div>
+                <img src="images/16070253.webp" alt="Campo Industria" class="era-image" onerror="this.style.display='none';">
             </div>
 
-            <!-- Era 3: Dream Team -->
+            <!-- Era 3: Una época dorada -->
             <div class="era-card">
-                <div class="era-number">3</div>
-                <h2 class="era-title">La era del 'Dream Team'</h2>
-                <div class="era-period">1988 - 1996</div>
-                <div class="era-description">
-                    Bajo la dirección de Johan Cruyff, el Barça recupera su identidad ganadora y establece un estilo de juego inconfundible.
+                <div class="era-content">
+                    <div class="era-number">3</div>
+                    <h2 class="era-title">Una época dorada</h2>
+                    <div class="era-period">1919 - 1929</div>
+                    <div class="era-description">
+                        Primera gran etapa de títulos (Copa del Rey) y popularidad.
+                    </div>
+                    <div class="era-hito">
+                        <strong>Hito:</strong> Los jugadores (como Samitier o Zamora) se convierten en los primeros ídolos de masas. Se inaugura el campo de Les Corts (1922).
+                    </div>
                 </div>
-                <div class="era-hito">
-                    <strong>Hito:</strong> La conquista de la <strong>primera Copa de Europa</strong> en 1992 (Wembley).
-                </div>
+                <img src="images/16070414.webp" alt="Época dorada" class="era-image" onerror="this.style.display='none';">
             </div>
 
-            <!-- Era 4: Los mejores éxitos deportivos -->
+            <!-- Era 4: Luchando contra la historia -->
             <div class="era-card">
-                <div class="era-number">4</div>
-                <h2 class="era-title">Los mejores éxitos deportivos de la historia</h2>
-                <div class="era-period">2008 - 2020</div>
-                <div class="era-description">
-                    La etapa más gloriosa. El FC Barcelona maravilla al mundo con un estilo de juego único que es elogiado globalmente.
+                <div class="era-content">
+                    <div class="era-number">4</div>
+                    <h2 class="era-title">Luchando contra la historia</h2>
+                    <div class="era-period">1930 - 1939</div>
+                    <div class="era-description">
+                        Una década marcada por la inestabilidad política, la crisis económica y la Guerra Civil Española, que amenazaron la existencia del club (incluyendo el bombardeo de la sede social).
+                    </div>
                 </div>
-                <div class="era-hito">
-                    <strong>Hito:</strong> Se ganan <strong>3 Ligas de Campeones</strong> en una década y se consolida la hegemonía mundial del club.
-                </div>
-            </div>
-        </div>
-
-        <div style="margin-top: 50px; padding-top: 30px; border-top: 3px solid rgba(255, 255, 255, 0.3);">
-            <h2 style="text-align: center; font-size: 2em; margin-bottom: 30px; text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);">
-                Menciones Honoríficas
-            </h2>
-            
-            <div class="era-card" style="border-left-color: rgba(255, 255, 255, 0.5);">
-                <h3 style="color: #FFD700; font-size: 1.5em; margin-bottom: 15px;">1909-1919: Consolidación</h3>
-                <div class="era-description">
-                    Consolidación con el primer campo propio (calle Industria).
-                </div>
+                <img src="images/16070442.webp" alt="Guerra Civil" class="era-image" onerror="this.style.display='none';">
             </div>
 
-            <div class="era-card" style="border-left-color: rgba(255, 255, 255, 0.5);">
-                <h3 style="color: #FFD700; font-size: 1.5em; margin-bottom: 15px;">1969-1978: La llegada de Cruyff como jugador</h3>
-                <div class="era-description">
-                    La llegada de Cruyff como jugador y la democracia en el club.
+            <!-- Era 5: Años de perseverancia -->
+            <div class="era-card">
+                <div class="era-content">
+                    <div class="era-number">5</div>
+                    <h2 class="era-title">Años de perseverancia</h2>
+                    <div class="era-period">1939 - 1950</div>
+                    <div class="era-description">
+                        Tras la guerra, el club sufre una dura represión y depuración por parte de las autoridades, desnaturalizando la entidad, pero sobrevive gracias a la fidelidad de sus socios.
+                    </div>
                 </div>
+                <img src="images/16070582.webp" alt="Perseverancia" class="era-image" onerror="this.style.display='none';">
             </div>
 
-            <div class="era-card" style="border-left-color: rgba(255, 255, 255, 0.5);">
-                <h3 style="color: #FFD700; font-size: 1.5em; margin-bottom: 15px;">1978-1988: La era de las estrellas</h3>
-                <div class="era-description">
-                    La llegada de estrellas millonarias como Maradona y Schuster.
+            <!-- Era 6: Kubala y su tiempo -->
+            <div class="era-card">
+                <div class="era-content">
+                    <div class="era-number">6</div>
+                    <h2 class="era-title">Kubala y su tiempo</h2>
+                    <div class="era-period">1950 - 1961</div>
+                    <div class="era-description">
+                        La llegada de Ladislao Kubala revoluciona el club.
+                    </div>
+                    <div class="era-hito">
+                        <strong>Hito:</strong> El éxito es tal que el campo de Les Corts se queda pequeño, obligando a construir e inaugurar el <strong>Camp Nou</strong> en 1957.
+                    </div>
                 </div>
+                <img src="images/16070638.webp" alt="Kubala y Camp Nou" class="era-image" onerror="this.style.display='none';">
+            </div>
+
+            <!-- Era 7: Nueva dimensión social -->
+            <div class="era-card">
+                <div class="era-content">
+                    <div class="era-number">7</div>
+                    <h2 class="era-title">Nueva dimensión social</h2>
+                    <div class="era-period">1961 - 1969</div>
+                    <div class="era-description">
+                        A pesar de una época con menos éxitos deportivos, el club incrementa notablemente su número de socios y su importancia social en Cataluña.
+                    </div>
+                </div>
+                <img src="images/16183504.webp" alt="Nueva dimensión social" class="era-image" onerror="this.style.display='none';">
+            </div>
+
+            <!-- Era 8: Cruyff, democracia -->
+            <div class="era-card">
+                <div class="era-content">
+                    <div class="era-number">8</div>
+                    <h2 class="era-title">Cruyff, democracia</h2>
+                    <div class="era-period">1969 - 1978</div>
+                    <div class="era-description">
+                        Coincidiendo con el fin de la dictadura, el presidente Agustí Montal logra el fichaje soñado de <strong>Johan Cruyff</strong> (1973), devolviendo la alegría y la liga al club (el famoso 0-5 en el Bernabéu).
+                    </div>
+                </div>
+                <img src="images/16183511.webp" alt="Cruyff jugador" class="era-image" onerror="this.style.display='none';">
+            </div>
+
+            <!-- Era 9: Más socios, más estrellas -->
+            <div class="era-card">
+                <div class="era-content">
+                    <div class="era-number">9</div>
+                    <h2 class="era-title">Más socios, más estrellas</h2>
+                    <div class="era-period">1978 - 1988</div>
+                    <div class="era-description">
+                        Bajo la presidencia de Josep Lluís Núñez, el club crece económicamente y llegan superestrellas mundiales como <strong>Maradona</strong>, <strong>Schuster</strong> y <strong>Quini</strong>. Se gana la primera Recopa de Europa.
+                    </div>
+                </div>
+                <img src="images/16183518.webp" alt="Maradona y estrellas" class="era-image" onerror="this.style.display='none';">
+            </div>
+
+            <!-- Era 10: Dream Team -->
+            <div class="era-card">
+                <div class="era-content">
+                    <div class="era-number">10</div>
+                    <h2 class="era-title">La era del 'Dream Team'</h2>
+                    <div class="era-period">1988 - 1996</div>
+                    <div class="era-description">
+                        Johan Cruyff regresa como entrenador y cambia la historia para siempre con un fútbol ofensivo inolvidable.
+                    </div>
+                    <div class="era-hito">
+                        <strong>Hito:</strong> La <strong>Primera Copa de Europa (1992)</strong> y 4 ligas consecutivas.
+                    </div>
+                </div>
+                <img src="images/16183525.webp" alt="Dream Team" class="era-image" onerror="this.style.display='none';">
+            </div>
+
+            <!-- Era 11: Un club centenario -->
+            <div class="era-card">
+                <div class="era-content">
+                    <div class="era-number">11</div>
+                    <h2 class="era-title">Un club centenario</h2>
+                    <div class="era-period">1996 - 2008</div>
+                    <div class="era-description">
+                        Se celebra el centenario del club. Deportivamente es una etapa de transición que culmina con la llegada de <strong>Ronaldinho</strong> y la conquista de la segunda Champions en París (2006).
+                    </div>
+                </div>
+                <img src="images/16183532.webp" alt="Centenario y Ronaldinho" class="era-image" onerror="this.style.display='none';">
+            </div>
+
+            <!-- Era 12: Los mejores éxitos -->
+            <div class="era-card">
+                <div class="era-content">
+                    <div class="era-number">12</div>
+                    <h2 class="era-title">Los mejores éxitos deportivos de la historia</h2>
+                    <div class="era-period">2008 - 2020</div>
+                    <div class="era-description">
+                        La hegemonía mundial. Con Pep Guardiola, Luis Enrique y la figura de <strong>Leo Messi</strong>, el Barça maravilla al mundo.
+                    </div>
+                    <div class="era-hito">
+                        <strong>Hito:</strong> Se ganan <strong>3 Champions League</strong> en una década, tripletes y sextetes, practicando un fútbol elogiado en todo el planeta.
+                    </div>
+                </div>
+                <img src="images/mini_MESSI-E-INIESTA-COPA-01.webp" alt="Messi y éxitos" class="era-image" onerror="this.style.display='none';">
             </div>
         </div>
 
@@ -295,4 +371,3 @@
 </body>
 
 </html>
-
